@@ -31,7 +31,7 @@ Complete Profit & Loss statement with KPI cards for Net Sales, Gross Margin %, a
 **Key metrics:** Gross Sales · Pre/Post Invoice Deductions · Net Sales · COGS · Gross Margin · Operational Expenses · Net Profit  
 **Analysis dimensions:** Benchmark (BM) vs current year, YoY change, change %
 
-![Finance View](Finance-view.png)
+![Finance View](Finance view.png)
 
 ---
 
@@ -41,7 +41,7 @@ Customer performance analysis with a geographic performance matrix showing GM% v
 
 **Key visuals:** Customer ranking table · Bubble matrix (25+ countries) · Unit economics funnel · Product segment breakdown
 
-![Sales View](Sales-view.png)
+![Sales View](Sales view.png)
 
 ---
 
@@ -51,7 +51,7 @@ Market performance by segment and category, with a division-level performance ma
 
 **Key visuals:** Market performance tree table · Division performance matrix · Unit economics waterfall · Regional profit comparison
 
-![Marketing View](Marketing-view.png)
+![Marketing View](Marketing view.png)
 
 ---
 
@@ -61,7 +61,7 @@ Forecast accuracy and risk analysis dashboard tracking Forecast Accuracy %, Net 
 
 **Key visuals:** Forecast accuracy KPIs · Forecast accuracy performance over time · Key metrics by customer with risk flags · Metrics by segment, category & product
 
-![Supply Chain View](Supply-Chain-view.png)
+![Supply Chain View](Supply Chain view.png)
 
 ---
 
