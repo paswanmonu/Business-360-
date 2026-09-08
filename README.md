@@ -111,10 +111,3 @@ Forecast accuracy and risk analysis dashboard tracking Forecast Accuracy %, Net 
 - Target GM · Tolerance · NS GM Target
 
 ---
-
-## Notes
-
-- This dashboard was built using **practice data from a professional Power BI course** — no confidential or real company data is included. The goal was to demonstrate end-to-end BI capability: data modeling, DAX, UX design, and executive storytelling.
-- The `.pbix` file is available on request — feel free to reach out on [LinkedIn](https://www.linkedin.com/in/ram-krishnaa-g-c-31136021b/).
-
----
