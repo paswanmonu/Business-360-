@@ -31,7 +31,7 @@ Complete Profit & Loss statement with KPI cards for Net Sales, Gross Margin %, a
 **Key metrics:** Gross Sales · Pre/Post Invoice Deductions · Net Sales · COGS · Gross Margin · Operational Expenses · Net Profit  
 **Analysis dimensions:** Benchmark (BM) vs current year, YoY change, change %
 
-![Finance View](Finance view.png)
+![Finance View](https://raw.githubusercontent.com/paswanmonu/Business360_Analysis/refs/heads/main/Finance%20view.png)
 
 ---
 
