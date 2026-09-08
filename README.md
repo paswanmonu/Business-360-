@@ -1,4 +1,4 @@
-# 📊 Business Insights 360 — Power BI Dashboard
+# Business Insights 360 — Power BI Dashboard
 
 > An end-to-end executive dashboard built in Power BI, consolidating Finance, Sales, Marketing, and Supply Chain insights for leadership decision-making. Built on 1M+ rows of data using a star schema model with custom DAX measures.
 
